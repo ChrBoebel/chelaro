@@ -2,7 +2,7 @@ name: finance-os
 
 services:
   postgres:
-    image: postgres:17.11-alpine3.23@sha256:9ea644da56f1a82283b173fa38a316636fe7c538991a8ae41998cd3765434991
+    image: postgres:17.12-alpine3.23@sha256:57a828ad76b719bbed499fc30f71754bbe37d78c8c4c990a1a2096380b8d7ca5
     restart: unless-stopped
     environment:
       POSTGRES_DB: ${FINANCE_OS_POSTGRES_DB:?set FINANCE_OS_POSTGRES_DB in .env}
